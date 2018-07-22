@@ -50,6 +50,19 @@ Should we support both? (It makes sense since `1 min` should contain space, but 
 
 [@nazarov-tech](https://github.com/nazarov-tech/): this is not much obvious. Should `1024 KB` be converted to `1024 * 1024` (bytes) or to `1` (megabytes)?
 
+
+### The level on which we would convert
+
+Say we have `2h` (two hours). We could convert it to:
+
+```python
+2 * 60              # minutes
+2 * 60 * 60         # seconds
+2 * 60 * 60 * 1000  # milliseconds
+```
+
+So what's the general rule? Where do we stop?
+
 ### Unit prefixes
 
 Should we support [unit prefixes](https://en.wikipedia.org/wiki/Unit_prefix) in some way?
