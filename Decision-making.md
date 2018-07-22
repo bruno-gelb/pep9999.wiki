@@ -22,6 +22,7 @@ or
 
 ```python
 193.121.convert_from('mph')  # multiple points? doesn't look so good..
+```
 
 [@nazarov-tech](https://github.com/nazarov-tech/): this is again about the scope. And I personally don't like the idea of bringing multiple methods to do one things. Besides, there's already a lot of good packages in Python that allow work with units: [pint](http://pint.readthedocs.io/en/latest/).
 
