@@ -35,6 +35,15 @@ assert 120mph == 193.121  # 2nd type: one units to the other
 
 Should we support both or only one? Is there any other types?
 
+### Space between the number and the unit abbreviation
+
+```python
+1 min  # with space
+1min   # without space
+```
+
+Should we support both? (It makes sense since `1 min` should contain space, but not the `256K`.)
+
 ### Increasing vs decreasing conversion
 
 [@nazarov-tech](https://github.com/nazarov-tech/): this is not much obvious. Should `1024 KB` be converted to `1024 * 1024` (bytes) or to `1` (megabytes)?
