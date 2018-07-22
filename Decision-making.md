@@ -3,6 +3,10 @@
 [@ximaera](https://github.com/ximaera): Should we mark some sections of the PEP as optional?
 Or should we only propose the part with the literals?
 
+> Wherever possible, it is considered preferable to reduce the scope of a proposal
+
+[source](https://www.python.org/dev/peps/pep-0001/#id38)
+
 ### Mapping method
 
 [@nazarov-tech](https://github.com/nazarov-tech/): we should define a single convenient method of mapping. Allowing us to tell with 100% certainty:
