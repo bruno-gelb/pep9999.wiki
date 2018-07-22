@@ -9,6 +9,8 @@ Or should we only propose the part with the literals?
 1. which units we would take, and which we would ignore
 1. what we do in case of naming collision (single abbreviation could mean two things)
 
+http://abacus.bates.edu/~ganderso/biology/resources/writing/HTWabbr.html
+
 ### Literals vs functions
 
 What could be the purpose of syntax via functions? And how exactly would it look like?
