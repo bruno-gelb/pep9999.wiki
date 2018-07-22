@@ -13,9 +13,14 @@ Or should we only propose the part with the literals?
 
 [@nazarov-tech](https://github.com/nazarov-tech/): this is again about the scope. And I personally don't like the idea of bringing multiple methods to do one things.
 
-### Big literals to small vs different measure systems conversion in literals 
+### Two types of conversion
 
-TODO
+```python
+assert 5h == 5 * 60       # 1st type: big units to small
+assert 120mph == 193.121  # 2nd type: one units to the other
+```
+
+Should we support both or only one? Is there any other types?
 
 ### Non-obviousness of increasing vs decreasing conversion
 
