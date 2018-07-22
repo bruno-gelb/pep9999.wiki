@@ -11,6 +11,18 @@ Or should we only propose the part with the literals?
 
 ### Literals vs functions
 
+What could be the purpose of syntax via functions? And how exactly would it look like?
+
+```python
+>>> convert(120, 'mph', 'kmh')
+193.121
+```
+
+or
+
+```python
+193.121.convert_from('mph')  # multiple points? doesn't look so good..
+
 [@nazarov-tech](https://github.com/nazarov-tech/): this is again about the scope. And I personally don't like the idea of bringing multiple methods to do one things. Besides, there's already a lot of good packages in Python that allow work with units: [pint](http://pint.readthedocs.io/en/latest/).
 
 ### Two types of conversion
@@ -25,3 +37,13 @@ Should we support both or only one? Is there any other types?
 ### Increasing vs decreasing conversion
 
 [@nazarov-tech](https://github.com/nazarov-tech/): this is not much obvious. Should `1024 KB` be converted to `1024 * 1024` (bytes) or to `1` (megabytes)?
+
+### Unit prefixes
+
+Should we support [unit prefixes](https://en.wikipedia.org/wiki/Unit_prefix) in some way?
+
+```python
+>>> size = 5000 milli
+>>> print (size)
+5
+```
