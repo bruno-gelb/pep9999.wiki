@@ -63,6 +63,8 @@ Say we have `2h` (two hours). We could convert it to:
 
 So what's the general rule? Where do we stop?
 
+I suggest the rule to be _"convert to the smallest possible non-prefixed standard unit"_.
+
 ### Unit prefixes
 
 Should we support [unit prefixes](https://en.wikipedia.org/wiki/Unit_prefix) in some way?
