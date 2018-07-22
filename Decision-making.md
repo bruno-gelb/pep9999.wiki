@@ -50,6 +50,8 @@ Should we support both or only one? Is there any other types?
 
 Should we support both? (It makes sense since `1 min` should contain space, but not the `256K`.)
 
+Though we would probably have to support only the space choice, because otherwise collisions with stuff like hex literals (`0x12AF`).
+
 ### Increasing vs decreasing conversion
 
 [@nazarov-tech](https://github.com/nazarov-tech/): this is not much obvious. Should `1024 KB` be converted to `1024 * 1024` (bytes) or to `1` (megabytes)?
